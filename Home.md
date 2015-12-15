@@ -1,4 +1,4 @@
-# Welcome to the TEA_Lang_Core project page!
+## Welcome to the TEA_Lang_Core project page!
 
 The TEA_Lang_Core was our project presented as a requisite for the ICOM 4036 Programming Languages course offered by professor Wilson Rivera at the University of Puerto Rico, Mayagüez Campus. The TEA development team consist of Enddy Y. Gonzales, Jonathan A. Román and Enrique J. Vargas
 
